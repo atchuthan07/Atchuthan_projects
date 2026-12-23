@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:background="?attr/colorPrimary"
+        android:elevation="6dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SafeShadow"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnPrimary" />
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stay protected every day"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnBackground"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Background monitoring, quick alerts, and contact safety made simple."
+                android:textSize="14sp"
+                android:textColor="?attr/colorOnBackground"
+                android:alpha="0.82"
+                android:layout_marginBottom="20dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@drawable/bg_card"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔴 Safety Mode: OFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/colorOnSurface"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your safety status is updated in real time. Use the controls below to manage detection and alerts."
+                    android:textSize="14sp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:alpha="0.82" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnToggleSafety"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Enable Safety Mode"
+                android:textSize="16sp"
+                android:textAllCaps="false"
+                app:backgroundTint="?attr/colorPrimary"
+                app:cornerRadius="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTravelMode"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Start Travel Mode"
+                android:textSize="16sp"
+                android:textAllCaps="false"
+                app:backgroundTint="?attr/colorInfo"
+                app:cornerRadius="12dp"
+                android:layout_marginTop="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSetupContacts"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Manage Emergency Contacts"
+                android:textSize="16sp"
+                android:textAllCaps="false"
+                app:backgroundTint="?attr/colorSecondary"
+                app:strokeColor="?attr/colorOutline"
+                app:strokeWidth="1dp"
+                app:cornerRadius="12dp"
+                android:layout_marginTop="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSOS"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:text="SOS"
+                android:textSize="22dp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                app:backgroundTint="?attr/colorError"
+                app:cornerRadius="60dp"
+                android:layout_marginTop="24dp"
+                android:layout_gravity="center_horizontal"
+                android:elevation="8dp"
+                android:stateListAnimator="@null" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

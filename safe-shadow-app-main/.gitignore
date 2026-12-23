@@ -1,0 +1,26 @@
+# Gradle and Android build outputs
+.gradle/
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+**/bin/
+**/out/
+**/obj/
+**/generated/
+**/tmp/
+**/.kotlin/
+
+# IDE settings and project metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local machine and environment files
+local.properties
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
